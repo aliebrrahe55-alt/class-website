@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>موقع فصل أولي أول</title>
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      margin-top: 40px;
+      color: #004080;
+      border-bottom: 2px solid #004080;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .card {
+      background: white;
+      margin: 15px 0;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin: 0;
+      color: #004080;
+    }
+    .card small {
+      color: #666;
+    }
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+    table th {
+      background: #004080;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    ✨ موقع فصل أولي أول ✨
+  </header>
+
+  <main>
+    <h2>📰 الأخبار</h2>
+    <div id="news-list"></div>
+
+    <h2>📢 الإعلانات</h2>
+    <div id="announcements"></div>
+
+    <h2>📅 جدول الأسبوع</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>اليوم</th>
+          <th>الأولى</th>
+          <th>الثانية</th>
+          <th>الثالثة</th>
+          <th>الرابعة</th>
+          <th>الخامسة</th>
+          <th>السادسة</th>
+          <th>السابعة</th>
+          <th>الثامنة</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>الأحد</td>
+          <td>تاريخ / أ. وردة</td>
+          <td>رياضة / س</td>
+          <td>برمجة / أ. محمود</td>
+          <td>عربي / أ. سمير</td>
+          <td>علوم / أ. محمود</td>
+          <td>برمجة / أ. محمود</td>
+          <td>فرنساوي / أ. عبد الناصر</td>
+          <td>إنجليزي / أ. جمال</td>
+        </tr>
+        <tr>
+          <td>الإثنين</td>
+          <td>عربي / أ. سمير</td>
+          <td>علوم / أ. فخري</td>
+          <td>رياضة / س</td>
+          <td>فرنساوي / أ. عبد الناصر</td>
+          <td>تاريخ / أ. وردة</td>
+          <td>تاريخ / أ. وردة</td>
+          <td>علوم / أ. فخري</td>
+          <td>أنشطة / أ. أحلام</td>
+        </tr>
+        <tr>
+          <td>الثلاثاء</td>
+          <td>رياضة / س</td>
+          <td>عربي / أ. سمير</td>
+          <td>فلسفة / أ. نانسي</td>
+          <td>تاريخ / أ. وردة</td>
+          <td>علوم / أ. فخري</td>
+          <td>علوم / أ. فخري</td>
+          <td>العاب / أ. عفاف</td>
+          <td>دين / أ. رجائي</td>
+        </tr>
+        <tr>
+          <td>الأربعاء</td>
+          <td>إنجليزي / أ. جمال</td>
+          <td>رياضة / س</td>
+          <td>برمجة / أ. محمود</td>
+          <td>فلسفة / أ. نانسي</td>
+          <td>تاريخ / أ. وردة</td>
+          <td>فلسفة / أ. نانسي</td>
+          <td>أنشطة / أ. سمير</td>
+          <td>علوم / أ. فخري</td>
+        </tr>
+        <tr>
+          <td>الخميس</td>
+          <td>أنالنسي / أ. نانسي</td>
+          <td>علوم / أ. فخري</td>
+          <td>عربي / أ. سمير</td>
+          <td>إنجليزي / أ. جمال</td>
+          <td>رياضة / س</td>
+          <td>برمجة / أ. محمود</td>
+          <td>فرنساوي / أ. عبد الناصر</td>
+          <td>عربي / أ. سمير</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    © 2025 — فصل أولي أول
+  </footer>
+
+  <script>
+    // الأخبار
+    const news = [
+      {
+        title:"تفتيش الكشاكيل يوم الأحد",
+        date:"2025-09-28",
+        excerpt:"جميع الأساتذة سيقومون بتفتيش الكشاكيل يوم الأحد، مع تسميع الدروس الماضية."
+      },
+      {
+        title:"مراجعة للتقييمات",
+        date:"2025-09-28",
+        excerpt:"سيتم عمل مراجعة شاملة من أجل التقييمات القادمة."
+      },
+      {
+        title:"الإذاعة المدرسية",
+        date:"2025-09-28",
+        excerpt:"على كل من يود الاشتراك في الإذاعة المدرسية الحضور في مبنى 1 ثانوي (المبنى الجديد)."
+      }
+    ];
+
+    // الإعلانات
+    const announcements = [
+      {title:"إحضار الكشاكيل", date:"2025-09-28", excerpt:"على جميع الطلاب إحضار كشاكيل المواد ليوم الأحد القادم."},
+      {title:"التقييمات الأسبوعية", date:"2025-09-28", excerpt:"ستكون التقييمات الأسبوعية لفصل أولي أول من بداية يوم الأحد القادم حتى يوم الاثنين."},
+      {title:"جدول الأسبوع", date:"2025-09-28", excerpt:"راجع جدول الحصص المرفق بالأسفل 👇"}
+    ];
+
+    function renderCards(data, targetId) {
+      const container = document.getElementById(targetId);
+      data.forEach(item=>{
+        const div = document.createElement('div');
+        div.className = 'card';
+        div.innerHTML = `
+          <h3>${item.title}</h3>
+          <small>${item.date}</small>
+          <p>${item.excerpt}</p>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    renderCards(news, "news-list");
+    renderCards(announcements, "announcements");
+  </script>
+</body>
+</html>
